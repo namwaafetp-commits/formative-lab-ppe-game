@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 1,
+  "locale": "th",
+  "title": "ฝึกสอบปฏิบัติ PPE และการเก็บสิ่งส่งตรวจ",
+  "sources": {
+    "ppe": "formative PPE+LAB/PPE Practice check point_2018.pdf",
+    "lab": "formative PPE+LAB/🎀Sample Collection.pdf",
+    "doe": "DOE_การเก็บสิ่งส่งตรวจทางห้องปฏิบัติการ_2021.02.02.pdf"
+  },
+  "ppe": {
+    "title": "การสวมและถอด PPE",
+    "profiles": {
+      "noGlasses": "ไม่สวมแว่นสายตา",
+      "glasses": "สวมแว่นสายตา"
+    },
+    "ratingLabels": {
+      "correct": "ทำถูกต้อง",
+      "mistake": "ทำแต่มีข้อผิดพลาด",
+      "omitted": "ไม่ทำ"
+    },
+    "practiceRatingMultipliers": { "correct": 1, "mistake": 0.5, "omitted": 0 },
+    "scoringNote": "โหมดฝึกให้ครึ่งคะแนนเมื่อมีข้อผิดพลาด และให้ 5 คะแนนสำหรับการถอดกระบังหน้าของผู้สวมแว่นสายตา (รูบริกต้นฉบับระบุ 7.5) คะแนนเต็มจึงเท่ากันทั้งสองกลุ่ม ค่า null หมายถึงเกณฑ์ที่ไม่ใช้กับผู้เข้าสอบกลุ่มนั้น",
+    "printedTotal": 100,
+    "itemTotals": { "noGlasses": 100, "glasses": 100 },
+    "stations": [
+      {
+        "id": "donning",
+        "title": "สวม PPE",
+        "printedTotal": 50,
+        "itemTotals": { "noGlasses": 50, "glasses": 50 },
+        "steps": [
+          {
+            "id": "don-n95",
+            "title": "สวมหน้ากาก N95",
+            "pages": [1],
+            "criteria": [
+              { "id": "don-n95-straps", "text": "ใส่สายล่างก่อน ตามด้วยสายบน และจัดให้สายไม่ไขว้กัน", "points": 5 },
+              { "id": "don-n95-check", "text": "ทำ Fit Check ตามเกณฑ์และตรวจว่ามีลมรั่วหรือไม่", "points": 5 }
+            ]
+          },
+          {
+            "id": "don-leg-covers",
+            "title": "สวมถุงหุ้มขา",
+            "pages": [1],
+            "criteria": [{ "id": "don-leg-covers-fit", "text": "จัดถุงหุ้มขาให้ตึง ขอบบนใกล้เข่า และผูกสายให้คลายได้ง่าย", "points": 5 }]
+          },
+          {
+            "id": "don-inner-gloves",
+            "title": "สวมถุงมือไนไตรล์ชั้นใน",
+            "pages": [1],
+            "criteria": [{ "id": "don-inner-gloves-fit", "text": "ใช้ถุงมือขนาด 12 นิ้วและดึงให้ตึง", "points": 5 }]
+          },
+          {
+            "id": "don-coverall",
+            "title": "สวมชุดป้องกันกันน้ำ",
+            "pages": [1],
+            "criteria": [{ "id": "don-coverall-body", "text": "สวมชุดจากล่างขึ้นบน พักหมวกไว้ รูดซิปถึงกลางลำตัว และเกี่ยวห่วงกับนิ้วกลาง", "points": 5 }]
+          },
+          {
+            "id": "don-boots",
+            "title": "สวมรองเท้าบูท",
+            "pages": [1],
+            "criteria": [{ "id": "don-boots-overlap", "text": "จัดขาชุดให้คลุมรองเท้าบูทและจัดถุงหุ้มเท้าตามเกณฑ์", "points": 5 }]
+          },
+          {
+            "id": "don-goggles",
+            "title": "สวมแว่นครอบตา",
+            "pages": [1],
+            "criteria": [{ "id": "don-goggles-fit", "text": "สวมแว่นครอบตาให้กระชับ ผู้สวมแว่นสายตาใช้แว่นสายตาร่วมกับกระบังหน้า", "points": { "noGlasses": 2.5, "glasses": null } }]
+          },
+          {
+            "id": "don-hood",
+            "title": "สวมหมวกของชุดป้องกัน",
+            "pages": [1, 2],
+            "criteria": [{ "id": "don-hood-seal", "text": "สวมหมวก รูดซิปจนสุดและล็อกหัวซิป แล้วบรรยายการปิดเทปจากล่างขึ้นบน", "points": 5 }]
+          },
+          {
+            "id": "don-outer-gloves",
+            "title": "สวมถุงมือยางชั้นนอก",
+            "pages": [2],
+            "criteria": [{ "id": "don-outer-gloves-overlap", "text": "สวมถุงมือชั้นนอกทับขอบแขนชุดและดึงให้ตึง", "points": 5 }]
+          },
+          {
+            "id": "don-shield",
+            "title": "สวมกระบังหน้า",
+            "pages": [2],
+            "criteria": [{ "id": "don-shield-fit", "text": "สวมกระบังป้องกันใบหน้า", "points": { "noGlasses": 2.5, "glasses": 5 } }]
+          },
+          {
+            "id": "don-final-check",
+            "title": "ตรวจความเรียบร้อย",
+            "pages": [2],
+            "criteria": [{ "id": "don-final-check-equipment", "text": "ตรวจอุปกรณ์และความสะดวกในการปฏิบัติงาน", "points": 5 }]
+          }
+        ]
+      },
+      {
+        "id": "doffing",
+        "title": "ถอด PPE",
+        "printedTotal": 50,
+        "itemTotals": { "noGlasses": 50, "glasses": 50 },
+        "steps": [
+          {
+            "id": "doff-outer-gloves",
+            "title": "ถอดถุงมือยางชั้นนอก",
+            "pages": [2],
+            "criteria": [{ "id": "doff-outer-gloves-technique", "text": "ถอดถุงมือโดยใช้หลักนอกจับนอก ในจับใน และทิ้งในถังขยะติดเชื้อ", "points": 5 }]
+          },
+          {
+            "id": "doff-shield",
+            "title": "ถอดกระบังหน้า",
+            "pages": [2],
+            "criteria": [{ "id": "doff-shield-grip", "text": "จับกระบังหน้าจากด้านหลังแล้วถอดออก", "points": { "noGlasses": 2.5, "glasses": 5 }, "sourcePoints": { "noGlasses": 2.5, "glasses": 7.5 } }]
+          },
+          {
+            "id": "doff-coverall",
+            "title": "ถอดชุดป้องกันกันน้ำ",
+            "pages": [2],
+            "criteria": [
+              { "id": "doff-coverall-zip", "text": "แกะเทปอย่างระมัดระวังและรูดซิปจากบนลงล่าง", "points": 2.5 },
+              { "id": "doff-coverall-hood", "text": "จับหมวกด้านหลังแล้วดึงไปด้านหลัง", "points": 2.5 },
+              { "id": "doff-coverall-roll", "text": "จับชุดด้านข้างและม้วนลงอย่างระมัดระวังให้คลุมรองเท้าบูท", "points": 5 }
+            ]
+          },
+          {
+            "id": "doff-boots",
+            "title": "ถอดรองเท้าบูท",
+            "pages": [3],
+            "criteria": [
+              { "id": "doff-boots-step", "text": "ถอดโดยให้ส้นเท้าหลุดก่อนและก้าวถอยออกทีละข้าง", "points": 2.5 },
+              { "id": "doff-boots-disposal", "text": "ม้วนชุดที่คลุมรองเท้าบูทแล้วนำไปทิ้ง", "points": 5 }
+            ]
+          },
+          {
+            "id": "doff-foot-covers",
+            "title": "ถอดถุงหุ้มเท้า",
+            "pages": [3],
+            "criteria": [{ "id": "doff-foot-covers-technique", "text": "คลายเชือก จับด้านนอกถอดทีละข้าง และสวมรองเท้าแตะที่เตรียมไว้", "points": 5 }]
+          },
+          {
+            "id": "doff-inner-gloves",
+            "title": "ถอดถุงมือไนไตรล์ชั้นใน",
+            "pages": [3],
+            "criteria": [
+              { "id": "doff-inner-gloves-technique", "text": "ถอดถุงมือโดยหลีกเลี่ยงการสัมผัสผิวที่ปนเปื้อน และทิ้งในถังขยะติดเชื้อ", "points": 5 },
+              { "id": "doff-inner-gloves-hygiene", "text": "ทำความสะอาดมือด้วยแอลกอฮอล์เจล", "points": 2.5 }
+            ]
+          },
+          {
+            "id": "doff-goggles",
+            "title": "ถอดแว่นครอบตา",
+            "pages": [3],
+            "criteria": [
+              { "id": "doff-goggles-grip", "text": "จับสายจากด้านหลังแล้วถอด โดยระวังแว่นสัมผัสใบหน้า", "points": { "noGlasses": 2.5, "glasses": null } },
+              { "id": "doff-goggles-hygiene", "text": "ทำความสะอาดมือด้วยแอลกอฮอล์เจลตามจุดตรวจในรูบริก", "points": 2.5 }
+            ]
+          },
+          {
+            "id": "doff-n95",
+            "title": "ถอดหน้ากาก N95",
+            "pages": [3],
+            "criteria": [
+              { "id": "doff-n95-straps", "text": "จับสายด้านหลัง ถอดสายล่างก่อนสายบน และควบคุมหน้ากากไม่ให้ดีดหรือสัมผัสใบหน้า", "points": 5 },
+              { "id": "doff-n95-hygiene", "text": "ทำความสะอาดมือด้วยแอลกอฮอล์เจล", "points": 2.5 }
+            ]
+          }
+        ]
+      }
+    ],
+    "examinerFields": { "pages": [4], "fields": ["criticalComments", "examiner", "date"] }
+  },
+  "lab": {
+    "title": "การเก็บสิ่งส่งตรวจ",
+    "practicePointsPerCorrectAnswer": 1,
+    "primaryReferenceId": "thai-doe-specimen-collection",
+    "references": {
+      "thai-doe-specimen-collection": {
+        "title": "การเก็บสิ่งส่งตรวจทางห้องปฏิบัติการ",
+        "publisher": "กองระบาดวิทยา กรมควบคุมโรค",
+        "sourceId": "doe",
+        "pageCount": 57
+      },
+      "thai-dmsc-enterovirus": {
+        "title": "คู่มือเครือข่ายห้องปฏิบัติการ โรคติดเชื้ออุบัติใหม่ ฉบับ 2564",
+        "publisher": "กรมวิทยาศาสตร์การแพทย์",
+        "section": "8. การเก็บและนำส่งตัวอย่างตรวจเชื้อ Enteroviruses (EV71, Coxsackie A16)",
+        "url": "https://ict.dmsc.moph.go.th/th/download/308/km/121#page=64"
+      },
+      "cdc-pertussis-pcr": {
+        "title": "Best Practices for Use of Polymerase Chain Reaction for Diagnosing Pertussis",
+        "publisher": "CDC",
+        "url": "https://www.cdc.gov/pertussis/php/pcr-bestpractices/"
+      },
+      "idsa-diarrhea": {
+        "title": "Clinical Practice Guidelines for the Diagnosis and Management of Infectious Diarrhea",
+        "publisher": "IDSA",
+        "section": "Recommendation 19",
+        "url": "https://www.idsociety.org/practice-guideline/infectious-diarrhea"
+      },
+      "cdc-group-a-strep": {
+        "title": "Testing for Strep Throat or Scarlet Fever",
+        "publisher": "CDC",
+        "url": "https://www.cdc.gov/group-a-strep/testing/index.html"
+      },
+      "cdc-norovirus-testing": {
+        "title": "Laboratory Testing for Norovirus",
+        "publisher": "CDC",
+        "url": "https://www.cdc.gov/norovirus/php/laboratories/"
+      },
+      "cdc-norovirus-specimens": {
+        "title": "Norovirus Specimen Collection",
+        "publisher": "CDC",
+        "url": "https://www.cdc.gov/norovirus/php/laboratories/specimen-collection.html"
+      },
+      "cdc-seasonal-flu-testing": {
+        "title": "Molecular Assays for Seasonal Influenza",
+        "publisher": "CDC",
+        "url": "https://www.cdc.gov/flu/hcp/testing-methods/molecular-assays.html"
+      },
+      "cdc-rsv-testing": {
+        "title": "Diagnostic Testing for RSV",
+        "publisher": "CDC",
+        "url": "https://www.cdc.gov/rsv/hcp/clinical-overview/diagnostic-testing.html"
+      },
+      "cdc-covid-specimens": {
+        "title": "Clinical Specimen Guidelines for COVID-19 Testing",
+        "publisher": "CDC",
+        "url": "https://www.cdc.gov/covid/hcp/clinical-care/clinical-specimen-guidelines.html"
+      },
+      "cdc-giardia-antigen": {
+        "title": "Stool Specimens – Detection of Parasite Antigens",
+        "publisher": "CDC",
+        "url": "https://www.cdc.gov/dpdx/diagnosticProcedures/stool/antigendetection.html"
+      },
+      "cdc-cdiff-testing": {
+        "title": "Clinical Testing and Diagnosis for C. diff Infection",
+        "publisher": "CDC",
+        "url": "https://www.cdc.gov/c-diff/hcp/diagnosis-testing/index.html"
+      },
+      "cdc-cdiff-appropriate-specimen": {
+        "title": "Clinical Guidance for C. diff Infection Prevention",
+        "publisher": "CDC",
+        "url": "https://www.cdc.gov/c-diff/hcp/clinical-guidance/index.html"
+      },
+      "cdc-foodborne-specimens": {
+        "title": "Outbreak Specimen Collection",
+        "publisher": "CDC",
+        "url": "https://www.cdc.gov/foodborne-outbreaks/php/confirming-cause/specimen-collection.html"
+      }
+    },
+    "steps": [
+      {"id": "prepare", "title": "เตรียมอุปกรณ์", "feedback": "เตรียม PPE เอกสาร ฉลาก อุปกรณ์เก็บตัวอย่าง และบรรจุภัณฑ์ ตรวจวันหมดอายุและประสานห้องปฏิบัติการ", "pages": [3, 4], "referenceIds": ["thai-doe-specimen-collection"], "referencePages": {"thai-doe-specimen-collection": [17, 18, 23]}},
+      {"id": "confirm", "title": "ยืนยันตัวผู้ป่วยและขอความยินยอม", "feedback": "แนะนำตัว ยืนยันตัวผู้ป่วย อธิบายขั้นตอนและอุปกรณ์ จัดท่า และขอความยินยอมก่อนเริ่ม", "pages": [3, 4], "referenceIds": ["thai-doe-specimen-collection"], "referencePages": {"thai-doe-specimen-collection": [18, 22]}},
+      {"id": "simulate", "title": "สาธิตการเก็บด้วยอุปกรณ์จำลอง", "feedback": "รักษาเทคนิคปลอดเชื้อ แสดงการจัดอุปกรณ์และใช้ตัวอย่างจำลองในสถานีฝึก", "pages": [3, 4], "referenceIds": ["thai-doe-specimen-collection"], "referencePages": {"thai-doe-specimen-collection": [18, 20]}},
+      {"id": "label", "title": "ตรวจฉลากและเอกสาร", "feedback": "ติดฉลากบนภาชนะ ระบุเลขลำดับ ชื่อ-นามสกุล อายุ ตำแหน่งและชนิดตัวอย่าง วันที่และเวลา แล้วเทียบกับเอกสารส่งตรวจ", "pages": [3, 4], "referenceIds": ["thai-doe-specimen-collection"], "referencePages": {"thai-doe-specimen-collection": [53, 55]}},
+      {"id": "package", "title": "จัดบรรจุภัณฑ์และเตรียมส่งตรวจ", "feedback": "ทบทวนบรรจุภัณฑ์สามชั้น แยกถุงของผู้ป่วยแต่ละราย และตรวจเงื่อนไขขนส่งของห้องปฏิบัติการตามรายการตรวจ", "pages": [3, 4], "referenceIds": ["thai-doe-specimen-collection"], "referencePages": {"thai-doe-specimen-collection": [17, 53, 54]}}
+    ],
+    "questions": [
+      { "id": "lab-material-check", "prompt": "ก่อนใช้อุปกรณ์เก็บตัวอย่าง ควรตรวจอะไรจากบรรจุภัณฑ์?", "options": { "label-date": "ฉลากและวันหมดอายุ", "color": "สีของปากกาที่ใช้เขียน", "order": "ลำดับการวางบนโต๊ะ" }, "answer": "label-date", "feedback": "บันทึกขีดเน้นให้อ่านฉลากและดูวันหมดอายุในช่วงเตรียมอุปกรณ์", "pages": [3, 4] },
+      {"id": "lab-consent", "prompt": "หลังยืนยันตัวผู้ป่วยแล้ว ควรทำอะไรก่อนสาธิตการเก็บ?", "options": {"finish": "ลงชื่อว่าส่งตัวอย่างเรียบร้อย", "explain": "อธิบายขั้นตอนและขอความยินยอม", "pack": "ปิดกล่องส่งตรวจ"}, "answer": "explain", "feedback": "ช่วงเตรียมผู้ป่วยรวมการอธิบายขั้นตอนและขอความยินยอมก่อนเริ่ม", "pages": [3, 4], "referenceIds": ["thai-doe-specimen-collection"], "referencePages": {"thai-doe-specimen-collection": [22]}},
+      { "id": "lab-sterile", "prompt": "ระหว่างสาธิตการเก็บตัวอย่าง ควรรักษาหลักใด?", "options": { "shared": "ใช้อุปกรณ์เดิมกับตัวอย่างทุกชิ้น", "uncovered": "วางอุปกรณ์ที่เปิดแล้วรวมกัน", "aseptic": "รักษาเทคนิคปลอดเชื้อ" }, "answer": "aseptic", "feedback": "บันทึกระบุ sterile technique ไว้ในช่วงเก็บตัวอย่าง", "pages": [3, 4] },
+      {"id": "lab-label-fields", "prompt": "ฉลากใดเหมาะกับตัวอย่างจำลองมากที่สุด?", "options": {"complete": "เลขลำดับ ชื่อผู้ป่วย อายุ ตำแหน่งและชนิดตัวอย่าง วันที่และเวลาเก็บ", "brief": "ชื่อการตรวจและสีฝาหลอด", "box": "เวลาเก็บและหมายเลขกล่อง"}, "answer": "complete", "feedback": "ข้อมูลนี้รวมจากบันทึกและตัวอย่างฉลากของ DOE ติดฉลากบนภาชนะและตรวจให้เลขลำดับตรงกับใบส่งตรวจ", "pages": [3, 4], "referenceIds": ["thai-doe-specimen-collection"], "referencePages": {"thai-doe-specimen-collection": [53]}},
+      {"id": "lab-packaging", "prompt": "บันทึกใช้คำใดเรียกการบรรจุสำหรับสถานีฝึก?", "options": {"double": "บรรจุสองชั้น", "triple": "บรรจุสามชั้น", "single": "บรรจุชั้นเดียว"}, "answer": "triple", "feedback": "บันทึกระบุ triple packing และสไลด์ DOE หน้า 54 แสดงตัวอย่างการบรรจุสามชั้น", "pages": [3, 4], "referenceIds": ["thai-doe-specimen-collection"], "referencePages": {"thai-doe-specimen-collection": [54]}},
+      {"id": "lab-id-mismatch", "prompt": "ในสถานีจำลอง รหัสบนหลอดไม่ตรงกับใบส่งตรวจ ควรทำอย่างไร?", "options": {"send": "ส่งไปก่อนและแก้ภายหลัง", "guess": "เดารหัสจากชื่อบนหลอด", "pause": "หยุดและตรวจสอบข้อมูลกับอาจารย์ผู้คุมสถานี"}, "answer": "pause", "feedback": "การตรวจความตรงกันของข้อมูลช่วยให้ติดตามตัวอย่างได้ คำถามนี้เป็นสถานการณ์ฝึกที่เรียบเรียงจากหัวข้อฉลากและใบส่งตรวจ", "pages": [3, 4], "referenceIds": ["thai-doe-specimen-collection"], "referencePages": {"thai-doe-specimen-collection": [53, 55]}},
+      { "id": "lab-ts", "prompt": "TS ในตารางระบบทางเดินหายใจหมายถึงอะไร?", "options": { "throat": "Throat swab", "transport": "Transport medium", "stool": "Stool sample" }, "answer": "throat", "feedback": "TS คือ throat swab ส่วน NPS เป็นตัวย่ออีกชนิดในตารางเดียวกัน", "pages": [1, 4] },
+      { "id": "lab-nps", "prompt": "NPS ย่อมาจากอะไร?", "options": { "nasal": "Nasal spray", "nasopharyngeal": "Nasopharyngeal swab", "throat": "Throat swab" }, "answer": "nasopharyngeal", "feedback": "NPS คือ nasopharyngeal swab", "pages": [1, 3, 4] },
+      { "id": "lab-vtm", "prompt": "VTM ย่อมาจากอะไร?", "options": { "viral": "Viral transport medium", "volume": "Validated test marker", "tube": "Vacuum transfer method" }, "answer": "viral", "feedback": "VTM เป็นคำเรียกประเภทของ transport medium ที่ปรากฏในตาราง", "pages": [1, 2, 4] },
+      {"id": "lab-gi-culture", "prompt": "ในตาราง GI Bact ของบันทึก คำย่อของการตรวจที่ระบุคือข้อใด?", "options": {"pcr": "PCR", "culture": "C/S", "serology": "Serology"}, "answer": "culture", "feedback": "บันทึกเขียน C/S ในช่องตรวจของกลุ่ม GI Bact", "pages": [2], "referenceIds": ["thai-doe-specimen-collection"], "referencePages": {"thai-doe-specimen-collection": [43]}},
+      {"id": "lab-gi-virus", "prompt": "ในตาราง GI Virus ของบันทึก ระบุการตรวจอะไร?", "options": {"culture": "C/S", "serology": "Serology", "pcr": "PCR"}, "answer": "pcr", "feedback": "บันทึกเขียน PCR ในช่องตรวจของกลุ่ม GI Virus", "pages": [2], "referenceIds": ["thai-doe-specimen-collection"], "referencePages": {"thai-doe-specimen-collection": [43]}},
+      {"id": "lab-gi-medium", "prompt": "ในตาราง GI Bact ชื่อ transport medium ที่ปรากฏคืออะไร?", "options": {"cary": "Cary-Blair", "stuart": "Stuart", "vtm": "VTM"}, "answer": "cary", "feedback": "Cary-Blair ปรากฏคู่กับหัวข้อ GI Bact ทั้งในตารางและหน้าสรุป และเป็นหนึ่งในตัวอย่างสื่อส่งตรวจที่ CDC ระบุสำหรับการสอบสวนการระบาด", "pages": [2, 4], "referenceIds": ["cdc-foodborne-specimens", "thai-doe-specimen-collection"], "referencePages": {"thai-doe-specimen-collection": [43, 48]}},
+      {"id": "lab-rs-medium", "prompt": "ในบรรทัด general bacteria ของตาราง RS ชื่อ transport medium ที่ปรากฏคืออะไร?", "options": {"cary": "Cary-Blair", "stuart": "Stuart", "vtm": "VTM"}, "answer": "stuart", "feedback": "Stuart อยู่ในแถว general bacteria ของตาราง RS", "pages": [1, 4], "referenceIds": ["thai-doe-specimen-collection"], "referencePages": {"thai-doe-specimen-collection": [35]}},
+      { "id": "lab-skin-label", "prompt": "สถานีจำลองให้ตัวอย่างจากรอยโรคผิวหนัง ข้อมูลใดช่วยแยกตัวอย่างสองหลอดจากคนเดียวกัน?", "options": { "name": "ชื่อผู้ป่วยอย่างเดียว", "site": "ตำแหน่งรอยโรคและชนิดตัวอย่างของแต่ละหลอด", "medium": "สีฝาหลอดอย่างเดียว" }, "answer": "site", "feedback": "หัวข้อรอยโรคแสดงว่าตัวอย่างอาจมีหลายชนิด ส่วนหัวข้อฉลากกำหนดให้บันทึกทั้งตำแหน่งและชนิดตัวอย่าง", "pages": [2, 3, 4] },
+      {"id": "lab-pcr-inhibition", "prompt": "คำว่า PCR inhibitor ในบันทึกหมายถึงอะไร?", "options": {"label": "ข้อมูลบนฉลากหลอด", "material": "สารหรือวัสดุที่รบกวนปฏิกิริยา PCR", "time": "เวลาที่ใช้ขนส่ง"}, "answer": "material", "feedback": "หน้าบันทึกเตือนว่าบางวัสดุรบกวน PCR ควรตรวจความเข้ากันได้ของวัสดุกับการตรวจ", "pages": [1, 4], "referenceIds": ["thai-doe-specimen-collection"], "referencePages": {"thai-doe-specimen-collection": [16]}},
+      {"id": "lab-pertussis-pcr-swab", "prompt": "ตาม CDC วัสดุหัว swab คู่ใดใช้ได้สำหรับ PCR ตรวจไอกรน?", "options": {"cotton-alginate": "สำลี และ calcium alginate", "rayon-nylon": "Rayon และ nylon-flocked", "rayon-cotton": "Rayon และสำลี"}, "answer": "rayon-nylon", "feedback": "CDC ระบุ polyester, rayon หรือ nylon-flocked ส่วนสำลีและ calcium alginate อาจรบกวน PCR", "pages": [1, 4], "referenceIds": ["cdc-pertussis-pcr", "thai-doe-specimen-collection"], "referencePages": {"thai-doe-specimen-collection": [16, 32]}},
+      { "id": "lab-pertussis-pcr-timing", "prompt": "ตาม CDC การตรวจ PCR สำหรับไอกรนมีความไวดีที่สุดในช่วงใด?", "options": { "first-three": "3 สัปดาห์แรกหลังเริ่มไอ", "week-five": "ตั้งแต่สัปดาห์ที่ 5 หลังเริ่มไอ", "after-cough": "หลังอาการไอหายเท่านั้น" }, "answer": "first-three", "feedback": "ช่วงที่ตรวจได้ไวที่สุดคือ 3 สัปดาห์แรกนับจากเริ่มไอ หลังสัปดาห์ที่ 4 ความเสี่ยงผลลบลวงเพิ่มขึ้น", "referenceIds": ["cdc-pertussis-pcr"] },
+      { "id": "lab-enterovirus-throat-timing", "prompt": "ตามคู่มือกรมวิทยาศาสตร์การแพทย์ ช่วงใดที่ระบุไว้สำหรับ throat swab เพื่อตรวจ EV71 หรือ Coxsackie A16?", "options": { "days-eight-to-fourteen": "วันที่ 8 ถึง 14 หลังเริ่มป่วย", "after-rash": "หลังผื่นหายเท่านั้น", "within-seven": "โดยเร็วที่สุดภายใน 7 วันหลังเริ่มป่วย" }, "answer": "within-seven", "feedback": "คู่มือฉบับ 2564 ระบุช่วงนี้สำหรับ throat swab โดยเฉพาะ", "pages": [1, 4], "referenceIds": ["thai-dmsc-enterovirus"] },
+      { "id": "lab-enterovirus-throat-medium", "prompt": "ตามคู่มือกรมวิทยาศาสตร์การแพทย์ throat swab สำหรับ EV71 หรือ Coxsackie A16 ใช้สื่อส่งตรวจชนิดใด?", "options": { "vtm": "Viral transport medium (VTM)", "cary": "Cary-Blair", "stuart": "Stuart" }, "answer": "vtm", "feedback": "คู่มือระบุ VTM สำหรับ throat swab และให้พิจารณา rectal swab เมื่อไม่สามารถเก็บตัวอย่างมาตรฐานได้", "pages": [1, 4], "referenceIds": ["thai-dmsc-enterovirus"] },
+      { "id": "lab-diarrhea-specimen", "prompt": "ตาม IDSA ตัวอย่างที่ควรเลือกก่อนสำหรับการตรวจหาสาเหตุของอุจจาระร่วงติดเชื้อคือข้อใด?", "options": { "throat": "Throat swab", "diarrheal-stool": "ตัวอย่างอุจจาระเหลว", "rectal": "Rectal swab ทุกกรณี" }, "answer": "diarrheal-stool", "feedback": "IDSA ให้เลือกอุจจาระเหลวก่อน สำหรับการตรวจแบคทีเรียอาจพิจารณา rectal swab หากเก็บอุจจาระเหลวไม่ทัน", "pages": [2, 4], "referenceIds": ["idsa-diarrhea"] },
+      { "id": "lab-doe-coordinate", "prompt": "ยังไม่แน่ใจว่าห้องปฏิบัติการรับตรวจตัวอย่างชนิดใด ควรทำอะไรในขั้นเตรียมสถานี?", "options": { "choose-by-color": "เลือกอุปกรณ์ตามสีฝาหลอด", "confirm-with-lab": "ประสานห้องปฏิบัติการเพื่อยืนยันชนิดตัวอย่างและวิธีตรวจ", "label-later": "เก็บตัวอย่างก่อนแล้วค่อยตรวจสอบ" }, "answer": "confirm-with-lab", "feedback": "DOE วางการประสานห้องปฏิบัติการไว้ก่อนเก็บตัวอย่าง และระบุให้ทราบว่าห้องปฏิบัติการใดรับตรวจและใช้วิธีใด", "referenceIds": ["thai-doe-specimen-collection"], "referencePages": { "thai-doe-specimen-collection": [17, 18] } },
+      { "id": "lab-doe-label-placement", "prompt": "ตามเอกสาร DOE ควรติดฉลากตัวอย่างจำลองไว้ที่ใด?", "options": { "container": "บนภาชนะเก็บตัวอย่าง", "zip-bag": "บนถุงซิปล็อกอย่างเดียว", "form": "บนใบส่งตรวจอย่างเดียว" }, "answer": "container", "feedback": "ติดฉลากบนภาชนะเก็บตัวอย่างและตรวจให้เลขลำดับตรงกับใบรายการส่งตรวจ", "referenceIds": ["thai-doe-specimen-collection"], "referencePages": { "thai-doe-specimen-collection": [53] } },
+      { "id": "lab-doe-bags", "prompt": "มีหลอดตัวอย่างจำลองของผู้ป่วยสองราย ควรจัดถุงชั้นแรกอย่างไร?", "options": { "same-bag": "ใส่ถุงเดียวกันหากตรวจรายการเดียวกัน", "separate": "แยกถุงของผู้ป่วยแต่ละราย", "no-bag": "วางหลอดทั้งสองลงกล่องโดยตรง" }, "answer": "separate", "feedback": "DOE ระบุให้แยกตัวอย่างของผู้ป่วยแต่ละราย เพื่อลดการปนเปื้อนหากภาชนะรั่วหรือแตก", "referenceIds": ["thai-doe-specimen-collection"], "referencePages": { "thai-doe-specimen-collection": [53, 54] } },
+      { "id": "lab-doe-pertussis-culture", "prompt": "ในสไลด์ที่มีหัวข้อ Charcoal Amies เอกสาร DOE ยกตัวอย่างสำหรับการตรวจไอกรนด้วยวิธีใด?", "options": { "pcr": "PCR", "serology": "Serology", "culture": "การเพาะเชื้อ" }, "answer": "culture", "feedback": "DOE ยก Charcoal Amies เป็นตัวอย่างสำหรับการเพาะเชื้อในหน้า 37 หน้า 32 แสดงตัวเลือกสื่อส่งตรวจสำหรับเพาะเชื้อหลายชนิดและแยกส่วน PCR ไว้", "referenceIds": ["thai-doe-specimen-collection"], "referencePages": { "thai-doe-specimen-collection": [32, 37] } }
+    ],
+    "sourceReview": [
+      { "pages": [1, 4], "topic": "การเลือก swab และสื่อส่งตรวจระบบทางเดินหายใจ", "issue": "DOE แยก Amies กับ Charcoal Amies ในหน้า 36–37 และยกหลายทางเลือกสำหรับเพาะเชื้อไอกรนในหน้า 32 เฉลยจึงระบุสไลด์และวิธีตรวจให้ชัดเจน ส่วนคำถามเรื่องวัสดุหัว swab สำหรับ PCR อ้าง CDC", "referenceIds": ["thai-doe-specimen-collection", "cdc-pertussis-pcr"], "referencePages": { "thai-doe-specimen-collection": [32, 36, 37] } },
+      { "pages": [1, 2, 4], "topic": "จุดเปลี่ยนตามวันเริ่มอาการ", "issue": "คำถาม EV71 และ Coxsackie A16 ใช้คู่มือกรมวิทยาศาสตร์การแพทย์สำหรับ throat swab คู่มือพิจารณา rectal swab เมื่อเก็บตัวอย่างมาตรฐานไม่ได้ จึงใช้เงื่อนไขความพร้อมของตัวอย่างในเฉลยฝึก", "referenceIds": ["thai-dmsc-enterovirus"] },
+      { "pages": [1, 2, 4], "topic": "กรณีเชื้อที่ต้องใช้แนวทางเฉพาะ", "issue": "ตารางมีกรณีระบบทางเดินหายใจและรอยโรคที่ต้องอ้างอิงแนวทางเฉพาะของห้องปฏิบัติการ ชุดฝึกใช้โจทย์จำลองด้านการสื่อสารและการตรวจเอกสาร" },
+      { "pages": [3, 4], "topic": "อายุในฉลาก", "issue": "ตัวอย่างฉลากของ DOE ระบุอายุเช่นเดียวกับหน้าที่ 3 ของบันทึก โหมดฝึกใช้รายการข้อมูลที่รวมจากทั้งสองแหล่ง", "referenceIds": ["thai-doe-specimen-collection"], "referencePages": { "thai-doe-specimen-collection": [53] } },
+      { "pages": [3, 4], "topic": "วิธีสาธิตและเงื่อนไขขนส่ง", "issue": "DOE แยกเงื่อนไขตามชนิดตัวอย่างและวิธีตรวจ โหมดฝึกให้ตรวจข้อกำหนดของห้องปฏิบัติการตามรายการตรวจ", "referenceIds": ["thai-doe-specimen-collection"], "referencePages": { "thai-doe-specimen-collection": [12, 17, 43, 54, 55] } }
+    ]
+  }
+}

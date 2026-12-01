@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="description" content="เกมจำลองสถานการณ์เวรปฏิบัติการ PPE และการเก็บสิ่งส่งตรวจทางห้องปฏิบัติการ">
+  <title>OUTBREAK SHIFT · เกมจำลอง PPE &amp; Lab</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="hud-bar">
+    <div class="wrap hud-bar-inner">
+      <button type="button" class="brand-btn" data-action="go-lobby" aria-label="กลับหน้าหลักเกม">
+        <span class="brand-icon" aria-hidden="true">☣</span>
+        <span><strong>OUTBREAK SHIFT</strong><small>PPE &amp; LAB GAME SIMULATOR</small></span>
+      </button>
+      <div class="hud-controls">
+        <button type="button" class="icon-btn" id="sound-toggle" data-action="toggle-sound" aria-pressed="true">🔊 เสียงเปิด</button>
+        <button type="button" class="icon-btn" id="bgm-toggle" data-action="toggle-bgm" aria-pressed="false">🎵 เพลงปิด</button>
+        <a class="ghost-link" href="../exam-simulator/index.html">โหมดเว็บปกติ ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <div id="fx-layer" class="fx-layer" aria-hidden="true"></div>
+  <div id="hazard-flash" class="hazard-flash" aria-hidden="true"></div>
+
+  <main class="wrap game-main" id="app" tabindex="-1">
+    <p class="loading-msg" role="status">กำลังโหลดศูนย์บัญชาการ…</p>
+  </main>
+
+  <footer class="game-footer">
+    <div class="wrap footer-inner">
+      <span>OUTBREAK SHIFT SIMULATOR · ใช้ฐานข้อมูลและเกณฑ์เดียวกับสถานีสอบปฏิบัติ</span>
+      <span>โหมดเกมจำลอง (แยกจากเว็บปกติ)</span>
+    </div>
+  </footer>
+
+  <script type="module" src="./app.mjs"></script>
+</body>
+</html>
